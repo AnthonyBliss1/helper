@@ -1,0 +1,5825 @@
+{
+  "contentHash": "64ce7c41bdc102c1077c8733e1364975d3697f3467c19df26e16242c056850cc",
+  "files": [
+    {
+      "name": "annotated_types",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "annotated_types-0.7.0.dist-info",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "annotated_types-0.7.0.dist-info/INSTALLER",
+      "size": 4,
+      "perm": 420
+    },
+    {
+      "name": "annotated_types-0.7.0.dist-info/METADATA",
+      "size": 15046,
+      "perm": 420
+    },
+    {
+      "name": "annotated_types-0.7.0.dist-info/RECORD",
+      "size": 802,
+      "perm": 420
+    },
+    {
+      "name": "annotated_types-0.7.0.dist-info/WHEEL",
+      "size": 87,
+      "perm": 420
+    },
+    {
+      "name": "annotated_types-0.7.0.dist-info/licenses",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "annotated_types-0.7.0.dist-info/licenses/LICENSE",
+      "size": 1083,
+      "perm": 420
+    },
+    {
+      "name": "annotated_types/__init__.py",
+      "size": 13819,
+      "perm": 420
+    },
+    {
+      "name": "annotated_types/py.typed",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "bin",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "bin/dotenv",
+      "size": 237,
+      "perm": 493
+    },
+    {
+      "name": "bin/f2py",
+      "size": 241,
+      "perm": 493
+    },
+    {
+      "name": "bin/numpy-config",
+      "size": 241,
+      "perm": 493
+    },
+    {
+      "name": "bin/pdftext",
+      "size": 276,
+      "perm": 493
+    },
+    {
+      "name": "bin/pypdfium2",
+      "size": 250,
+      "perm": 493
+    },
+    {
+      "name": "click",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "click-8.2.1.dist-info",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "click-8.2.1.dist-info/INSTALLER",
+      "size": 4,
+      "perm": 420
+    },
+    {
+      "name": "click-8.2.1.dist-info/METADATA",
+      "size": 2471,
+      "perm": 420
+    },
+    {
+      "name": "click-8.2.1.dist-info/RECORD",
+      "size": 2415,
+      "perm": 420
+    },
+    {
+      "name": "click-8.2.1.dist-info/WHEEL",
+      "size": 82,
+      "perm": 420
+    },
+    {
+      "name": "click-8.2.1.dist-info/licenses",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "click-8.2.1.dist-info/licenses/LICENSE.txt",
+      "size": 1475,
+      "perm": 420
+    },
+    {
+      "name": "click/__init__.py",
+      "size": 4473,
+      "perm": 420
+    },
+    {
+      "name": "click/_compat.py",
+      "size": 18693,
+      "perm": 420
+    },
+    {
+      "name": "click/_termui_impl.py",
+      "size": 26712,
+      "perm": 420
+    },
+    {
+      "name": "click/_textwrap.py",
+      "size": 1400,
+      "perm": 420
+    },
+    {
+      "name": "click/_winconsole.py",
+      "size": 8465,
+      "perm": 420
+    },
+    {
+      "name": "click/core.py",
+      "size": 117343,
+      "perm": 420
+    },
+    {
+      "name": "click/decorators.py",
+      "size": 18461,
+      "perm": 420
+    },
+    {
+      "name": "click/exceptions.py",
+      "size": 9891,
+      "perm": 420
+    },
+    {
+      "name": "click/formatting.py",
+      "size": 9726,
+      "perm": 420
+    },
+    {
+      "name": "click/globals.py",
+      "size": 1923,
+      "perm": 420
+    },
+    {
+      "name": "click/parser.py",
+      "size": 18979,
+      "perm": 420
+    },
+    {
+      "name": "click/py.typed",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "click/shell_completion.py",
+      "size": 19857,
+      "perm": 420
+    },
+    {
+      "name": "click/termui.py",
+      "size": 30847,
+      "perm": 420
+    },
+    {
+      "name": "click/testing.py",
+      "size": 18702,
+      "perm": 420
+    },
+    {
+      "name": "click/types.py",
+      "size": 38389,
+      "perm": 420
+    },
+    {
+      "name": "click/utils.py",
+      "size": 20245,
+      "perm": 420
+    },
+    {
+      "name": "dotenv",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "dotenv/__init__.py",
+      "size": 1292,
+      "perm": 420
+    },
+    {
+      "name": "dotenv/__main__.py",
+      "size": 129,
+      "perm": 420
+    },
+    {
+      "name": "dotenv/cli.py",
+      "size": 6197,
+      "perm": 420
+    },
+    {
+      "name": "dotenv/ipython.py",
+      "size": 1303,
+      "perm": 420
+    },
+    {
+      "name": "dotenv/main.py",
+      "size": 12467,
+      "perm": 420
+    },
+    {
+      "name": "dotenv/parser.py",
+      "size": 5186,
+      "perm": 420
+    },
+    {
+      "name": "dotenv/py.typed",
+      "size": 26,
+      "perm": 420
+    },
+    {
+      "name": "dotenv/variables.py",
+      "size": 2348,
+      "perm": 420
+    },
+    {
+      "name": "dotenv/version.py",
+      "size": 22,
+      "perm": 420
+    },
+    {
+      "name": "numpy",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy-2.3.2.dist-info",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy-2.3.2.dist-info/DELVEWHEEL",
+      "size": 446,
+      "perm": 420
+    },
+    {
+      "name": "numpy-2.3.2.dist-info/INSTALLER",
+      "size": 4,
+      "perm": 420
+    },
+    {
+      "name": "numpy-2.3.2.dist-info/LICENSE.txt",
+      "size": 47722,
+      "perm": 420
+    },
+    {
+      "name": "numpy-2.3.2.dist-info/METADATA",
+      "size": 60935,
+      "perm": 420
+    },
+    {
+      "name": "numpy-2.3.2.dist-info/RECORD",
+      "size": 110636,
+      "perm": 420
+    },
+    {
+      "name": "numpy-2.3.2.dist-info/REQUESTED",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "numpy-2.3.2.dist-info/WHEEL",
+      "size": 85,
+      "perm": 420
+    },
+    {
+      "name": "numpy-2.3.2.dist-info/entry_points.txt",
+      "size": 220,
+      "perm": 420
+    },
+    {
+      "name": "numpy.libs",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy.libs/libscipy_openblas64_-860d95b1c38e637ce4509f5fa24fbf2a.dll",
+      "size": 20403712,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "size": 575056,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/__config__.py",
+      "size": 5693,
+      "perm": 420
+    },
+    {
+      "name": "numpy/__config__.pyi",
+      "size": 2469,
+      "perm": 420
+    },
+    {
+      "name": "numpy/__init__.cython-30.pxd",
+      "size": 48364,
+      "perm": 420
+    },
+    {
+      "name": "numpy/__init__.pxd",
+      "size": 44912,
+      "perm": 420
+    },
+    {
+      "name": "numpy/__init__.py",
+      "size": 26476,
+      "perm": 420
+    },
+    {
+      "name": "numpy/__init__.pyi",
+      "size": 218723,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_array_api_info.py",
+      "size": 10700,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_array_api_info.pyi",
+      "size": 5071,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_configtool.py",
+      "size": 1046,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_configtool.pyi",
+      "size": 25,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/_core/__init__.py",
+      "size": 5728,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/__init__.pyi",
+      "size": 88,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/_add_newdocs.py",
+      "size": 215860,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/_add_newdocs.pyi",
+      "size": 171,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/_add_newdocs_scalars.py",
+      "size": 12990,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/_add_newdocs_scalars.pyi",
+      "size": 589,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/_asarray.py",
+      "size": 4045,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/_asarray.pyi",
+      "size": 1114,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/_dtype.py",
+      "size": 10913,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/_dtype.pyi",
+      "size": 1909,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/_dtype_ctypes.py",
+      "size": 3846,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/_dtype_ctypes.pyi",
+      "size": 3765,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/_exceptions.py",
+      "size": 5321,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/_exceptions.pyi",
+      "size": 1955,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/_internal.py",
+      "size": 29939,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/_internal.pyi",
+      "size": 2726,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/_machar.py",
+      "size": 11924,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/_machar.pyi",
+      "size": 1955,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/_methods.py",
+      "size": 9685,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/_methods.pyi",
+      "size": 548,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/_multiarray_tests.cp313-win_amd64.lib",
+      "size": 2418,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/_core/_multiarray_tests.cp313-win_amd64.pyd",
+      "size": 63488,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/_core/_multiarray_umath.cp313-win_amd64.lib",
+      "size": 2192,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/_core/_multiarray_umath.cp313-win_amd64.pyd",
+      "size": 4529664,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/_core/_operand_flag_tests.cp313-win_amd64.lib",
+      "size": 2228,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/_core/_operand_flag_tests.cp313-win_amd64.pyd",
+      "size": 12288,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/_core/_rational_tests.cp313-win_amd64.lib",
+      "size": 2156,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/_core/_rational_tests.cp313-win_amd64.pyd",
+      "size": 39936,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/_core/_simd.cp313-win_amd64.lib",
+      "size": 1976,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/_core/_simd.cp313-win_amd64.pyd",
+      "size": 2410496,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/_core/_simd.pyi",
+      "size": 694,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/_string_helpers.py",
+      "size": 2945,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/_string_helpers.pyi",
+      "size": 370,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/_struct_ufunc_tests.cp313-win_amd64.lib",
+      "size": 2228,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/_core/_struct_ufunc_tests.cp313-win_amd64.pyd",
+      "size": 14336,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/_core/_type_aliases.py",
+      "size": 3608,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/_type_aliases.pyi",
+      "size": 2485,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/_ufunc_config.py",
+      "size": 15541,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/_ufunc_config.pyi",
+      "size": 1004,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/_umath_tests.cp313-win_amd64.lib",
+      "size": 2104,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/_core/_umath_tests.cp313-win_amd64.pyd",
+      "size": 34304,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/_core/arrayprint.py",
+      "size": 67053,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/arrayprint.pyi",
+      "size": 7209,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/cversions.py",
+      "size": 360,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/defchararray.py",
+      "size": 39434,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/defchararray.pyi",
+      "size": 29120,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/einsumfunc.py",
+      "size": 54318,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/einsumfunc.pyi",
+      "size": 5077,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/fromnumeric.py",
+      "size": 148151,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/fromnumeric.pyi",
+      "size": 43784,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/function_base.py",
+      "size": 20228,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/function_base.pyi",
+      "size": 7342,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/getlimits.py",
+      "size": 26849,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/getlimits.pyi",
+      "size": 64,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/_core/include/numpy",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/_core/include/numpy/__multiarray_api.c",
+      "size": 13074,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/__multiarray_api.h",
+      "size": 63261,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/__ufunc_api.c",
+      "size": 1809,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/__ufunc_api.h",
+      "size": 13516,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/_neighborhood_iterator_imp.h",
+      "size": 1947,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/_numpyconfig.h",
+      "size": 902,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/_public_dtype_api_table.h",
+      "size": 4660,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/arrayobject.h",
+      "size": 211,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/arrayscalars.h",
+      "size": 4439,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/dtype_api.h",
+      "size": 19718,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/halffloat.h",
+      "size": 2029,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/ndarrayobject.h",
+      "size": 12361,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/ndarraytypes.h",
+      "size": 67760,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/npy_2_compat.h",
+      "size": 8795,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/npy_2_complexcompat.h",
+      "size": 885,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/npy_3kcompat.h",
+      "size": 10022,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/npy_common.h",
+      "size": 33563,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/npy_cpu.h",
+      "size": 4349,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/npy_endian.h",
+      "size": 2912,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/npy_math.h",
+      "size": 19460,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/npy_no_deprecated_api.h",
+      "size": 698,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/npy_os.h",
+      "size": 1298,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/numpyconfig.h",
+      "size": 7515,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/random",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/_core/include/numpy/random/LICENSE.txt",
+      "size": 1039,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/random/bitgen.h",
+      "size": 508,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/random/distributions.h",
+      "size": 10070,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/random/libdivide.h",
+      "size": 82217,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/ufuncobject.h",
+      "size": 12123,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/include/numpy/utils.h",
+      "size": 1222,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/lib",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/_core/lib/npy-pkg-config",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/_core/lib/npy-pkg-config/mlib.ini",
+      "size": 156,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/lib/npy-pkg-config/npymath.ini",
+      "size": 381,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/lib/npymath.lib",
+      "size": 156370,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/_core/lib/pkgconfig",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/_core/lib/pkgconfig/numpy.pc",
+      "size": 198,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/memmap.py",
+      "size": 13014,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/memmap.pyi",
+      "size": 50,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/multiarray.py",
+      "size": 59917,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/multiarray.pyi",
+      "size": 33435,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/numeric.py",
+      "size": 85082,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/numeric.pyi",
+      "size": 19924,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/numerictypes.py",
+      "size": 16590,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/numerictypes.pyi",
+      "size": 3462,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/overrides.py",
+      "size": 7424,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/overrides.pyi",
+      "size": 1761,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/printoptions.py",
+      "size": 1088,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/printoptions.pyi",
+      "size": 622,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/records.py",
+      "size": 37856,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/records.pyi",
+      "size": 9268,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/shape_base.py",
+      "size": 33736,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/shape_base.pyi",
+      "size": 4928,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/strings.py",
+      "size": 52465,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/strings.pyi",
+      "size": 14013,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/_core/tests/_locales.py",
+      "size": 2248,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/_natype.py",
+      "size": 6730,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/data",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/_core/tests/data/astype_copy.pkl",
+      "size": 716,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/_core/tests/data/generate_umath_validation_data.cpp",
+      "size": 6012,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/data/recarray_from_file.fits",
+      "size": 8640,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/data/umath-validation-set-README.txt",
+      "size": 982,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/data/umath-validation-set-arccos.csv",
+      "size": 62794,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/data/umath-validation-set-arccosh.csv",
+      "size": 62794,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/data/umath-validation-set-arcsin.csv",
+      "size": 62768,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/data/umath-validation-set-arcsinh.csv",
+      "size": 61718,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/data/umath-validation-set-arctan.csv",
+      "size": 61734,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/data/umath-validation-set-arctanh.csv",
+      "size": 62768,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/data/umath-validation-set-cbrt.csv",
+      "size": 62275,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/data/umath-validation-set-cos.csv",
+      "size": 60497,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/data/umath-validation-set-cosh.csv",
+      "size": 62298,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/data/umath-validation-set-exp.csv",
+      "size": 17903,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/data/umath-validation-set-exp2.csv",
+      "size": 60053,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/data/umath-validation-set-expm1.csv",
+      "size": 61728,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/data/umath-validation-set-log.csv",
+      "size": 11963,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/data/umath-validation-set-log10.csv",
+      "size": 70551,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/data/umath-validation-set-log1p.csv",
+      "size": 61732,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/data/umath-validation-set-log2.csv",
+      "size": 70546,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/data/umath-validation-set-sin.csv",
+      "size": 59981,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/data/umath-validation-set-sinh.csv",
+      "size": 61722,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/data/umath-validation-set-tan.csv",
+      "size": 61728,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/data/umath-validation-set-tanh.csv",
+      "size": 61728,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/examples",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/_core/tests/examples/cython",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/_core/tests/examples/cython/checks.pyx",
+      "size": 11147,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/examples/cython/meson.build",
+      "size": 1311,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/examples/cython/setup.py",
+      "size": 898,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/examples/limited_api",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/_core/tests/examples/limited_api/limited_api1.c",
+      "size": 363,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/examples/limited_api/limited_api2.pyx",
+      "size": 214,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/examples/limited_api/limited_api_latest.c",
+      "size": 471,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/examples/limited_api/meson.build",
+      "size": 1686,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/tests/examples/limited_api/setup.py",
+      "size": 461,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/umath.py",
+      "size": 2190,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_core/umath.pyi",
+      "size": 2840,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_distributor_init.py",
+      "size": 436,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_distributor_init.pyi",
+      "size": 28,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_expired_attrs_2_0.py",
+      "size": 3905,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_expired_attrs_2_0.pyi",
+      "size": 1315,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_globals.py",
+      "size": 3187,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_globals.pyi",
+      "size": 297,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_pyinstaller",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/_pyinstaller/__init__.py",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_pyinstaller/__init__.pyi",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_pyinstaller/hook-numpy.py",
+      "size": 1398,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_pyinstaller/hook-numpy.pyi",
+      "size": 362,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_pyinstaller/tests",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/_pyinstaller/tests/__init__.py",
+      "size": 345,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_pyinstaller/tests/pyinstaller-smoke.py",
+      "size": 1175,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_pytesttester.py",
+      "size": 6529,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_pytesttester.pyi",
+      "size": 515,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_typing",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/_typing/__init__.py",
+      "size": 7336,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_typing/_add_docstring.py",
+      "size": 4152,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_typing/_array_like.py",
+      "size": 4294,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_typing/_callable.pyi",
+      "size": 12133,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_typing/_char_codes.py",
+      "size": 8977,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_typing/_dtype_like.py",
+      "size": 3876,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_typing/_extended_precision.py",
+      "size": 449,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_typing/_nbit.py",
+      "size": 651,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_typing/_nbit_base.py",
+      "size": 3152,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_typing/_nbit_base.pyi",
+      "size": 780,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_typing/_nested_sequence.py",
+      "size": 2584,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_typing/_scalars.py",
+      "size": 964,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_typing/_shape.py",
+      "size": 283,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_typing/_ufunc.py",
+      "size": 163,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_typing/_ufunc.pyi",
+      "size": 27516,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_utils",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/_utils/__init__.py",
+      "size": 3572,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_utils/__init__.pyi",
+      "size": 756,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_utils/_convertions.py",
+      "size": 347,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_utils/_convertions.pyi",
+      "size": 122,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_utils/_inspect.py",
+      "size": 7628,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_utils/_inspect.pyi",
+      "size": 2326,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_utils/_pep440.py",
+      "size": 14474,
+      "perm": 420
+    },
+    {
+      "name": "numpy/_utils/_pep440.pyi",
+      "size": 3991,
+      "perm": 420
+    },
+    {
+      "name": "numpy/char",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/char/__init__.py",
+      "size": 95,
+      "perm": 420
+    },
+    {
+      "name": "numpy/char/__init__.pyi",
+      "size": 1651,
+      "perm": 420
+    },
+    {
+      "name": "numpy/conftest.py",
+      "size": 8835,
+      "perm": 420
+    },
+    {
+      "name": "numpy/core",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/core/__init__.py",
+      "size": 1323,
+      "perm": 420
+    },
+    {
+      "name": "numpy/core/__init__.pyi",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "numpy/core/_dtype.py",
+      "size": 333,
+      "perm": 420
+    },
+    {
+      "name": "numpy/core/_dtype.pyi",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "numpy/core/_dtype_ctypes.py",
+      "size": 361,
+      "perm": 420
+    },
+    {
+      "name": "numpy/core/_dtype_ctypes.pyi",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "numpy/core/_internal.py",
+      "size": 976,
+      "perm": 420
+    },
+    {
+      "name": "numpy/core/_multiarray_umath.py",
+      "size": 2155,
+      "perm": 420
+    },
+    {
+      "name": "numpy/core/_utils.py",
+      "size": 944,
+      "perm": 420
+    },
+    {
+      "name": "numpy/core/arrayprint.py",
+      "size": 349,
+      "perm": 420
+    },
+    {
+      "name": "numpy/core/defchararray.py",
+      "size": 357,
+      "perm": 420
+    },
+    {
+      "name": "numpy/core/einsumfunc.py",
+      "size": 349,
+      "perm": 420
+    },
+    {
+      "name": "numpy/core/fromnumeric.py",
+      "size": 353,
+      "perm": 420
+    },
+    {
+      "name": "numpy/core/function_base.py",
+      "size": 361,
+      "perm": 420
+    },
+    {
+      "name": "numpy/core/getlimits.py",
+      "size": 345,
+      "perm": 420
+    },
+    {
+      "name": "numpy/core/multiarray.py",
+      "size": 818,
+      "perm": 420
+    },
+    {
+      "name": "numpy/core/numeric.py",
+      "size": 372,
+      "perm": 420
+    },
+    {
+      "name": "numpy/core/numerictypes.py",
+      "size": 357,
+      "perm": 420
+    },
+    {
+      "name": "numpy/core/overrides.py",
+      "size": 345,
+      "perm": 420
+    },
+    {
+      "name": "numpy/core/overrides.pyi",
+      "size": 532,
+      "perm": 420
+    },
+    {
+      "name": "numpy/core/records.py",
+      "size": 337,
+      "perm": 420
+    },
+    {
+      "name": "numpy/core/shape_base.py",
+      "size": 349,
+      "perm": 420
+    },
+    {
+      "name": "numpy/core/umath.py",
+      "size": 329,
+      "perm": 420
+    },
+    {
+      "name": "numpy/ctypeslib",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/ctypeslib/__init__.py",
+      "size": 206,
+      "perm": 420
+    },
+    {
+      "name": "numpy/ctypeslib/__init__.pyi",
+      "size": 652,
+      "perm": 420
+    },
+    {
+      "name": "numpy/ctypeslib/_ctypeslib.py",
+      "size": 19682,
+      "perm": 420
+    },
+    {
+      "name": "numpy/ctypeslib/_ctypeslib.pyi",
+      "size": 8329,
+      "perm": 420
+    },
+    {
+      "name": "numpy/doc",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/doc/ufuncs.py",
+      "size": 5552,
+      "perm": 420
+    },
+    {
+      "name": "numpy/dtypes.py",
+      "size": 1353,
+      "perm": 420
+    },
+    {
+      "name": "numpy/dtypes.pyi",
+      "size": 16175,
+      "perm": 420
+    },
+    {
+      "name": "numpy/exceptions.py",
+      "size": 8047,
+      "perm": 420
+    },
+    {
+      "name": "numpy/exceptions.pyi",
+      "size": 776,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/__init__.py",
+      "size": 2534,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/__init__.pyi",
+      "size": 138,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/__main__.py",
+      "size": 135,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/__version__.py",
+      "size": 49,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/__version__.pyi",
+      "size": 46,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/_backends",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/_backends/__init__.py",
+      "size": 308,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/_backends/__init__.pyi",
+      "size": 141,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/_backends/_backend.py",
+      "size": 1195,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/_backends/_backend.pyi",
+      "size": 1388,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/_backends/_distutils.py",
+      "size": 2461,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/_backends/_distutils.pyi",
+      "size": 476,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/_backends/_meson.py",
+      "size": 8338,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/_backends/_meson.pyi",
+      "size": 1932,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/_backends/meson.build.template",
+      "size": 1654,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/_isocbind.py",
+      "size": 2422,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/_isocbind.pyi",
+      "size": 352,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/_src_pyf.py",
+      "size": 7942,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/_src_pyf.pyi",
+      "size": 1041,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/auxfuncs.py",
+      "size": 27924,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/auxfuncs.pyi",
+      "size": 8275,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/capi_maps.py",
+      "size": 30890,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/capi_maps.pyi",
+      "size": 1099,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/cb_rules.py",
+      "size": 25716,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/cb_rules.pyi",
+      "size": 512,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/cfuncs.py",
+      "size": 54223,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/cfuncs.pyi",
+      "size": 833,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/common_rules.py",
+      "size": 5173,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/common_rules.pyi",
+      "size": 332,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/crackfortran.py",
+      "size": 150604,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/crackfortran.pyi",
+      "size": 10534,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/diagnose.py",
+      "size": 5224,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/diagnose.pyi",
+      "size": 24,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/f2py2e.py",
+      "size": 29549,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/f2py2e.pyi",
+      "size": 2229,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/f90mod_rules.py",
+      "size": 10079,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/f90mod_rules.pyi",
+      "size": 467,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/func2subr.py",
+      "size": 10378,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/func2subr.pyi",
+      "size": 393,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/rules.py",
+      "size": 64720,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/rules.pyi",
+      "size": 1369,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/setup.cfg",
+      "size": 50,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/src",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/src/fortranobject.c",
+      "size": 47792,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/src/fortranobject.h",
+      "size": 5996,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/symbolic.py",
+      "size": 54730,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/symbolic.pyi",
+      "size": 6304,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/__init__.py",
+      "size": 345,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/abstract_interface",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/abstract_interface/foo.f90",
+      "size": 692,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/abstract_interface/gh18403_mod.f90",
+      "size": 111,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/array_from_pyobj",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/array_from_pyobj/wrapmodule.c",
+      "size": 7713,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/assumed_shape",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/assumed_shape/.f2py_f2cmap",
+      "size": 30,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/assumed_shape/foo_free.f90",
+      "size": 494,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/assumed_shape/foo_mod.f90",
+      "size": 540,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/assumed_shape/foo_use.f90",
+      "size": 288,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/assumed_shape/precision.f90",
+      "size": 134,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/block_docstring",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/block_docstring/foo.f",
+      "size": 103,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/callback",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/callback/foo.f",
+      "size": 1316,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/callback/gh17797.f90",
+      "size": 155,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/callback/gh18335.f90",
+      "size": 523,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/callback/gh25211.f",
+      "size": 189,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/callback/gh25211.pyf",
+      "size": 465,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/callback/gh26681.f90",
+      "size": 584,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/cli",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/cli/gh_22819.pyf",
+      "size": 148,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/cli/hi77.f",
+      "size": 74,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/cli/hiworld.f90",
+      "size": 54,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/common",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/common/block.f",
+      "size": 235,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/common/gh19161.f90",
+      "size": 203,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/crackfortran",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/crackfortran/accesstype.f90",
+      "size": 221,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/crackfortran/common_with_division.f",
+      "size": 511,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/crackfortran/data_common.f",
+      "size": 201,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/crackfortran/data_multiplier.f",
+      "size": 202,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/crackfortran/data_stmts.f90",
+      "size": 713,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/crackfortran/data_with_comments.f",
+      "size": 183,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/crackfortran/foo_deps.f90",
+      "size": 134,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/crackfortran/gh15035.f",
+      "size": 391,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/crackfortran/gh17859.f",
+      "size": 352,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/crackfortran/gh22648.pyf",
+      "size": 248,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/crackfortran/gh23533.f",
+      "size": 131,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/crackfortran/gh23598.f90",
+      "size": 105,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/crackfortran/gh23598Warn.f90",
+      "size": 216,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/crackfortran/gh23879.f90",
+      "size": 352,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/crackfortran/gh27697.f90",
+      "size": 376,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/crackfortran/gh2848.f90",
+      "size": 295,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/crackfortran/operators.f90",
+      "size": 1233,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/crackfortran/privatemod.f90",
+      "size": 185,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/crackfortran/publicmod.f90",
+      "size": 177,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/crackfortran/pubprivmod.f90",
+      "size": 175,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/crackfortran/unicode_comment.f90",
+      "size": 102,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/f2cmap",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/f2cmap/.f2py_f2cmap",
+      "size": 83,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/f2cmap/isoFortranEnvMap.f90",
+      "size": 307,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/isocintrin",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/isocintrin/isoCtests.f90",
+      "size": 1032,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/kind",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/kind/foo.f90",
+      "size": 367,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/mixed",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/mixed/foo.f",
+      "size": 90,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/mixed/foo_fixed.f90",
+      "size": 187,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/mixed/foo_free.f90",
+      "size": 147,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/modules",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/modules/gh25337",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/modules/gh25337/data.f90",
+      "size": 188,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/modules/gh25337/use_data.f90",
+      "size": 185,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/modules/gh26920",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/modules/gh26920/two_mods_with_no_public_entities.f90",
+      "size": 423,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/modules/gh26920/two_mods_with_one_public_routine.f90",
+      "size": 424,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/modules/module_data_docstring.f90",
+      "size": 236,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/modules/use_modules.f90",
+      "size": 418,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/negative_bounds",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/negative_bounds/issue_20853.f90",
+      "size": 164,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/parameter",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/parameter/constant_array.f90",
+      "size": 1513,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/parameter/constant_both.f90",
+      "size": 1996,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/parameter/constant_compound.f90",
+      "size": 484,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/parameter/constant_integer.f90",
+      "size": 634,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/parameter/constant_non_compound.f90",
+      "size": 632,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/parameter/constant_real.f90",
+      "size": 633,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/quoted_character",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/quoted_character/foo.f",
+      "size": 496,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/regression",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/regression/AB.inc",
+      "size": 17,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/regression/assignOnlyModule.f90",
+      "size": 633,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/regression/datonly.f90",
+      "size": 409,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/regression/f77comments.f",
+      "size": 652,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/regression/f77fixedform.f95",
+      "size": 144,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/regression/f90continuation.f90",
+      "size": 285,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/regression/incfile.f90",
+      "size": 97,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/regression/inout.f90",
+      "size": 286,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/regression/lower_f2py_fortran.f90",
+      "size": 105,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/regression/mod_derived_types.f90",
+      "size": 589,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/return_character",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/return_character/foo77.f",
+      "size": 1025,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/return_character/foo90.f90",
+      "size": 1296,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/return_complex",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/return_complex/foo77.f",
+      "size": 1018,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/return_complex/foo90.f90",
+      "size": 1286,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/return_integer",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/return_integer/foo77.f",
+      "size": 1234,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/return_integer/foo90.f90",
+      "size": 1590,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/return_logical",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/return_logical/foo77.f",
+      "size": 1244,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/return_logical/foo90.f90",
+      "size": 1590,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/return_real",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/return_real/foo77.f",
+      "size": 978,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/return_real/foo90.f90",
+      "size": 1242,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/routines",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/routines/funcfortranname.f",
+      "size": 128,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/routines/funcfortranname.pyf",
+      "size": 451,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/routines/subrout.f",
+      "size": 94,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/routines/subrout.pyf",
+      "size": 332,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/size",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/size/foo.f90",
+      "size": 859,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/string",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/string/char.f90",
+      "size": 647,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/string/fixed_string.f90",
+      "size": 729,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/string/gh24008.f",
+      "size": 225,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/string/gh24662.f90",
+      "size": 204,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/string/gh25286.f90",
+      "size": 318,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/string/gh25286.pyf",
+      "size": 393,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/string/gh25286_bc.pyf",
+      "size": 396,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/string/scalar_string.f90",
+      "size": 185,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/string/string.f",
+      "size": 260,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/src/value_attrspec",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/f2py/tests/src/value_attrspec/gh21665.f90",
+      "size": 199,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/tests/util.py",
+      "size": 12554,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/use_rules.py",
+      "size": 3475,
+      "perm": 420
+    },
+    {
+      "name": "numpy/f2py/use_rules.pyi",
+      "size": 433,
+      "perm": 420
+    },
+    {
+      "name": "numpy/fft",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/fft/__init__.py",
+      "size": 8506,
+      "perm": 420
+    },
+    {
+      "name": "numpy/fft/__init__.pyi",
+      "size": 557,
+      "perm": 420
+    },
+    {
+      "name": "numpy/fft/_helper.py",
+      "size": 7022,
+      "perm": 420
+    },
+    {
+      "name": "numpy/fft/_helper.pyi",
+      "size": 1439,
+      "perm": 420
+    },
+    {
+      "name": "numpy/fft/_pocketfft.py",
+      "size": 64291,
+      "perm": 420
+    },
+    {
+      "name": "numpy/fft/_pocketfft.pyi",
+      "size": 3312,
+      "perm": 420
+    },
+    {
+      "name": "numpy/fft/_pocketfft_umath.cp313-win_amd64.lib",
+      "size": 2176,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/fft/_pocketfft_umath.cp313-win_amd64.pyd",
+      "size": 276480,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/fft/helper.py",
+      "size": 628,
+      "perm": 420
+    },
+    {
+      "name": "numpy/fft/helper.pyi",
+      "size": 913,
+      "perm": 420
+    },
+    {
+      "name": "numpy/fft/tests",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/fft/tests/__init__.py",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/lib/__init__.py",
+      "size": 3101,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/__init__.pyi",
+      "size": 1695,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_array_utils_impl.py",
+      "size": 1759,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_array_utils_impl.pyi",
+      "size": 846,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_arraypad_impl.py",
+      "size": 33186,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_arraypad_impl.pyi",
+      "size": 1926,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_arraysetops_impl.py",
+      "size": 42535,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_arraysetops_impl.pyi",
+      "size": 13247,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_arrayterator_impl.py",
+      "size": 7442,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_arrayterator_impl.pyi",
+      "size": 1922,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_datasource.py",
+      "size": 23431,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_datasource.pyi",
+      "size": 1027,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_format_impl.py",
+      "size": 37901,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_format_impl.pyi",
+      "size": 895,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_function_base_impl.py",
+      "size": 202269,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_function_base_impl.pyi",
+      "size": 25101,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_histograms_impl.py",
+      "size": 39517,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_histograms_impl.pyi",
+      "size": 1143,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_index_tricks_impl.py",
+      "size": 33253,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_index_tricks_impl.pyi",
+      "size": 6521,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_iotools.py",
+      "size": 31776,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_iotools.pyi",
+      "size": 3507,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_nanfunctions_impl.py",
+      "size": 73973,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_nanfunctions_impl.pyi",
+      "size": 885,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_npyio_impl.py",
+      "size": 101873,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_npyio_impl.pyi",
+      "size": 9689,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_polynomial_impl.py",
+      "size": 45599,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_polynomial_impl.pyi",
+      "size": 7315,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_scimath_impl.py",
+      "size": 16334,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_scimath_impl.pyi",
+      "size": 2867,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_shape_base_impl.py",
+      "size": 40780,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_shape_base_impl.pyi",
+      "size": 5647,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_stride_tricks_impl.py",
+      "size": 18574,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_stride_tricks_impl.pyi",
+      "size": 1889,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_twodim_base_impl.py",
+      "size": 35126,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_twodim_base_impl.pyi",
+      "size": 11631,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_type_check_impl.py",
+      "size": 19920,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_type_check_impl.pyi",
+      "size": 10063,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_ufunclike_impl.py",
+      "size": 6516,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_ufunclike_impl.pyi",
+      "size": 1355,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_user_array_impl.py",
+      "size": 7996,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_user_array_impl.pyi",
+      "size": 9335,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_utils_impl.py",
+      "size": 24125,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_utils_impl.pyi",
+      "size": 381,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_version.py",
+      "size": 5005,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/_version.pyi",
+      "size": 658,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/array_utils.py",
+      "size": 151,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/array_utils.pyi",
+      "size": 308,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/format.py",
+      "size": 501,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/format.pyi",
+      "size": 1548,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/introspect.py",
+      "size": 2844,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/introspect.pyi",
+      "size": 155,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/mixins.py",
+      "size": 7380,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/mixins.pyi",
+      "size": 3206,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/npyio.py",
+      "size": 69,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/npyio.pyi",
+      "size": 201,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/recfunctions.py",
+      "size": 61220,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/recfunctions.pyi",
+      "size": 13651,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/scimath.py",
+      "size": 182,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/scimath.pyi",
+      "size": 542,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/stride_tricks.py",
+      "size": 89,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/stride_tricks.pyi",
+      "size": 176,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/tests",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/lib/tests/__init__.py",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/tests/data",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/lib/tests/data/py2-np0-objarr.npy",
+      "size": 258,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/lib/tests/data/py2-objarr.npy",
+      "size": 258,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/lib/tests/data/py2-objarr.npz",
+      "size": 366,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/tests/data/py3-objarr.npy",
+      "size": 325,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/lib/tests/data/py3-objarr.npz",
+      "size": 453,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/tests/data/python3.npy",
+      "size": 96,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/lib/tests/data/win64python2.npy",
+      "size": 96,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/lib/user_array.py",
+      "size": 64,
+      "perm": 420
+    },
+    {
+      "name": "numpy/lib/user_array.pyi",
+      "size": 54,
+      "perm": 420
+    },
+    {
+      "name": "numpy/linalg",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/linalg/__init__.py",
+      "size": 2222,
+      "perm": 420
+    },
+    {
+      "name": "numpy/linalg/__init__.pyi",
+      "size": 1133,
+      "perm": 420
+    },
+    {
+      "name": "numpy/linalg/_linalg.py",
+      "size": 118713,
+      "perm": 420
+    },
+    {
+      "name": "numpy/linalg/_linalg.pyi",
+      "size": 11623,
+      "perm": 420
+    },
+    {
+      "name": "numpy/linalg/_umath_linalg.cp313-win_amd64.lib",
+      "size": 2120,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/linalg/_umath_linalg.cp313-win_amd64.pyd",
+      "size": 111104,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/linalg/_umath_linalg.pyi",
+      "size": 1470,
+      "perm": 420
+    },
+    {
+      "name": "numpy/linalg/lapack_lite.cp313-win_amd64.lib",
+      "size": 2084,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/linalg/lapack_lite.cp313-win_amd64.pyd",
+      "size": 18432,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/linalg/lapack_lite.pyi",
+      "size": 2813,
+      "perm": 420
+    },
+    {
+      "name": "numpy/linalg/linalg.py",
+      "size": 602,
+      "perm": 420
+    },
+    {
+      "name": "numpy/linalg/linalg.pyi",
+      "size": 1001,
+      "perm": 420
+    },
+    {
+      "name": "numpy/linalg/tests",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/linalg/tests/__init__.py",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "numpy/ma",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/ma/API_CHANGES.txt",
+      "size": 3540,
+      "perm": 420
+    },
+    {
+      "name": "numpy/ma/LICENSE",
+      "size": 1616,
+      "perm": 420
+    },
+    {
+      "name": "numpy/ma/README.rst",
+      "size": 10110,
+      "perm": 420
+    },
+    {
+      "name": "numpy/ma/__init__.py",
+      "size": 1459,
+      "perm": 420
+    },
+    {
+      "name": "numpy/ma/__init__.pyi",
+      "size": 7404,
+      "perm": 420
+    },
+    {
+      "name": "numpy/ma/core.py",
+      "size": 297817,
+      "perm": 420
+    },
+    {
+      "name": "numpy/ma/core.pyi",
+      "size": 41921,
+      "perm": 420
+    },
+    {
+      "name": "numpy/ma/extras.py",
+      "size": 73024,
+      "perm": 420
+    },
+    {
+      "name": "numpy/ma/extras.pyi",
+      "size": 3928,
+      "perm": 420
+    },
+    {
+      "name": "numpy/ma/mrecords.py",
+      "size": 27846,
+      "perm": 420
+    },
+    {
+      "name": "numpy/ma/mrecords.pyi",
+      "size": 2069,
+      "perm": 420
+    },
+    {
+      "name": "numpy/ma/tests",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/ma/tests/__init__.py",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "numpy/ma/testutils.py",
+      "size": 10529,
+      "perm": 420
+    },
+    {
+      "name": "numpy/matlib.py",
+      "size": 11018,
+      "perm": 420
+    },
+    {
+      "name": "numpy/matlib.pyi",
+      "size": 10184,
+      "perm": 420
+    },
+    {
+      "name": "numpy/matrixlib",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/matrixlib/__init__.py",
+      "size": 255,
+      "perm": 420
+    },
+    {
+      "name": "numpy/matrixlib/__init__.pyi",
+      "size": 111,
+      "perm": 420
+    },
+    {
+      "name": "numpy/matrixlib/defmatrix.py",
+      "size": 31994,
+      "perm": 420
+    },
+    {
+      "name": "numpy/matrixlib/defmatrix.pyi",
+      "size": 495,
+      "perm": 420
+    },
+    {
+      "name": "numpy/matrixlib/tests",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/matrixlib/tests/__init__.py",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "numpy/polynomial",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/polynomial/__init__.py",
+      "size": 6913,
+      "perm": 420
+    },
+    {
+      "name": "numpy/polynomial/__init__.pyi",
+      "size": 713,
+      "perm": 420
+    },
+    {
+      "name": "numpy/polynomial/_polybase.py",
+      "size": 40549,
+      "perm": 420
+    },
+    {
+      "name": "numpy/polynomial/_polybase.pyi",
+      "size": 8472,
+      "perm": 420
+    },
+    {
+      "name": "numpy/polynomial/_polytypes.pyi",
+      "size": 23274,
+      "perm": 420
+    },
+    {
+      "name": "numpy/polynomial/chebyshev.py",
+      "size": 64325,
+      "perm": 420
+    },
+    {
+      "name": "numpy/polynomial/chebyshev.pyi",
+      "size": 4968,
+      "perm": 420
+    },
+    {
+      "name": "numpy/polynomial/hermite.py",
+      "size": 56343,
+      "perm": 420
+    },
+    {
+      "name": "numpy/polynomial/hermite.pyi",
+      "size": 2570,
+      "perm": 420
+    },
+    {
+      "name": "numpy/polynomial/hermite_e.py",
+      "size": 53947,
+      "perm": 420
+    },
+    {
+      "name": "numpy/polynomial/hermite_e.pyi",
+      "size": 2662,
+      "perm": 420
+    },
+    {
+      "name": "numpy/polynomial/laguerre.py",
+      "size": 54149,
+      "perm": 420
+    },
+    {
+      "name": "numpy/polynomial/laguerre.pyi",
+      "size": 2291,
+      "perm": 420
+    },
+    {
+      "name": "numpy/polynomial/legendre.py",
+      "size": 52734,
+      "perm": 420
+    },
+    {
+      "name": "numpy/polynomial/legendre.pyi",
+      "size": 2291,
+      "perm": 420
+    },
+    {
+      "name": "numpy/polynomial/polynomial.py",
+      "size": 53812,
+      "perm": 420
+    },
+    {
+      "name": "numpy/polynomial/polynomial.pyi",
+      "size": 2110,
+      "perm": 420
+    },
+    {
+      "name": "numpy/polynomial/polyutils.py",
+      "size": 23416,
+      "perm": 420
+    },
+    {
+      "name": "numpy/polynomial/polyutils.pyi",
+      "size": 10658,
+      "perm": 420
+    },
+    {
+      "name": "numpy/polynomial/tests",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/polynomial/tests/__init__.py",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "numpy/py.typed",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/random/LICENSE.md",
+      "size": 3582,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/__init__.pxd",
+      "size": 445,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/__init__.py",
+      "size": 7693,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/__init__.pyi",
+      "size": 2233,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/_bounded_integers.cp313-win_amd64.lib",
+      "size": 18000,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/random/_bounded_integers.cp313-win_amd64.pyd",
+      "size": 212480,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/random/_bounded_integers.pxd",
+      "size": 1763,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/_bounded_integers.pyi",
+      "size": 25,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/_common.cp313-win_amd64.lib",
+      "size": 2012,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/random/_common.cp313-win_amd64.pyd",
+      "size": 165888,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/random/_common.pxd",
+      "size": 5089,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/_common.pyi",
+      "size": 437,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/_examples",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/random/_examples/cffi",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/random/_examples/cffi/extending.py",
+      "size": 928,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/_examples/cffi/parse.py",
+      "size": 1803,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/_examples/cython",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/random/_examples/cython/extending.pyx",
+      "size": 2344,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/_examples/cython/extending_distributions.pyx",
+      "size": 3984,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/_examples/cython/meson.build",
+      "size": 1747,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/_examples/numba",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/random/_examples/numba/extending.py",
+      "size": 2045,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/_examples/numba/extending_distributions.py",
+      "size": 2103,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/_generator.cp313-win_amd64.lib",
+      "size": 18400,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/random/_generator.cp313-win_amd64.pyd",
+      "size": 718848,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/random/_generator.pyi",
+      "size": 24865,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/_mt19937.cp313-win_amd64.lib",
+      "size": 2032,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/random/_mt19937.cp313-win_amd64.pyd",
+      "size": 84992,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/random/_mt19937.pyi",
+      "size": 800,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/_pcg64.cp313-win_amd64.lib",
+      "size": 1996,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/random/_pcg64.cp313-win_amd64.pyd",
+      "size": 95232,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/random/_pcg64.pyi",
+      "size": 1186,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/_philox.cp313-win_amd64.lib",
+      "size": 2012,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/random/_philox.cp313-win_amd64.pyd",
+      "size": 78848,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/random/_philox.pyi",
+      "size": 1044,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/_pickle.py",
+      "size": 2830,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/_pickle.pyi",
+      "size": 1651,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/_sfc64.cp313-win_amd64.lib",
+      "size": 1996,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/random/_sfc64.cp313-win_amd64.pyd",
+      "size": 59392,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/random/_sfc64.pyi",
+      "size": 710,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/bit_generator.cp313-win_amd64.lib",
+      "size": 2120,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/random/bit_generator.cp313-win_amd64.pyd",
+      "size": 167424,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/random/bit_generator.pxd",
+      "size": 1042,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/bit_generator.pyi",
+      "size": 3728,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/c_distributions.pxd",
+      "size": 6454,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/lib",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/random/lib/npyrandom.lib",
+      "size": 149610,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/random/mtrand.cp313-win_amd64.lib",
+      "size": 17122,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/random/mtrand.cp313-win_amd64.pyd",
+      "size": 605696,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "numpy/random/mtrand.pyi",
+      "size": 23390,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/tests",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/random/tests/__init__.py",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/tests/data",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/random/tests/data/__init__.py",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/tests/data/generator_pcg64_np121.pkl.gz",
+      "size": 203,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/tests/data/generator_pcg64_np126.pkl.gz",
+      "size": 208,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/tests/data/mt19937-testset-1.csv",
+      "size": 16845,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/tests/data/mt19937-testset-2.csv",
+      "size": 16826,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/tests/data/pcg64-testset-1.csv",
+      "size": 24840,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/tests/data/pcg64-testset-2.csv",
+      "size": 24846,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/tests/data/pcg64dxsm-testset-1.csv",
+      "size": 24834,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/tests/data/pcg64dxsm-testset-2.csv",
+      "size": 24840,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/tests/data/philox-testset-1.csv",
+      "size": 24853,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/tests/data/philox-testset-2.csv",
+      "size": 24839,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/tests/data/sfc64-testset-1.csv",
+      "size": 24841,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/tests/data/sfc64-testset-2.csv",
+      "size": 24834,
+      "perm": 420
+    },
+    {
+      "name": "numpy/random/tests/data/sfc64_np126.pkl.gz",
+      "size": 290,
+      "perm": 420
+    },
+    {
+      "name": "numpy/rec",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/rec/__init__.py",
+      "size": 85,
+      "perm": 420
+    },
+    {
+      "name": "numpy/rec/__init__.pyi",
+      "size": 370,
+      "perm": 420
+    },
+    {
+      "name": "numpy/strings",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/strings/__init__.py",
+      "size": 85,
+      "perm": 420
+    },
+    {
+      "name": "numpy/strings/__init__.pyi",
+      "size": 1416,
+      "perm": 420
+    },
+    {
+      "name": "numpy/testing",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/testing/__init__.py",
+      "size": 603,
+      "perm": 420
+    },
+    {
+      "name": "numpy/testing/__init__.pyi",
+      "size": 2147,
+      "perm": 420
+    },
+    {
+      "name": "numpy/testing/_private",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/testing/_private/__init__.py",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "numpy/testing/_private/__init__.pyi",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "numpy/testing/_private/extbuild.py",
+      "size": 7966,
+      "perm": 420
+    },
+    {
+      "name": "numpy/testing/_private/extbuild.pyi",
+      "size": 651,
+      "perm": 420
+    },
+    {
+      "name": "numpy/testing/_private/utils.py",
+      "size": 98466,
+      "perm": 420
+    },
+    {
+      "name": "numpy/testing/_private/utils.pyi",
+      "size": 13442,
+      "perm": 420
+    },
+    {
+      "name": "numpy/testing/overrides.py",
+      "size": 2218,
+      "perm": 420
+    },
+    {
+      "name": "numpy/testing/overrides.pyi",
+      "size": 408,
+      "perm": 420
+    },
+    {
+      "name": "numpy/testing/print_coercion_tables.py",
+      "size": 6493,
+      "perm": 420
+    },
+    {
+      "name": "numpy/testing/print_coercion_tables.pyi",
+      "size": 848,
+      "perm": 420
+    },
+    {
+      "name": "numpy/testing/tests",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/testing/tests/__init__.py",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "numpy/tests",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/tests/__init__.py",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/typing/__init__.py",
+      "size": 6249,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/mypy_plugin.py",
+      "size": 6736,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/typing/tests/__init__.py",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/typing/tests/data/fail",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/arithmetic.pyi",
+      "size": 3821,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/array_constructors.pyi",
+      "size": 1234,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/array_like.pyi",
+      "size": 511,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/array_pad.pyi",
+      "size": 143,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/arrayprint.pyi",
+      "size": 632,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/arrayterator.pyi",
+      "size": 477,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/bitwise_ops.pyi",
+      "size": 421,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/char.pyi",
+      "size": 2865,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/chararray.pyi",
+      "size": 2418,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/comparisons.pyi",
+      "size": 777,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/constants.pyi",
+      "size": 81,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/datasource.pyi",
+      "size": 434,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/dtype.pyi",
+      "size": 322,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/einsumfunc.pyi",
+      "size": 470,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/flatiter.pyi",
+      "size": 735,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/fromnumeric.pyi",
+      "size": 5833,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/histograms.pyi",
+      "size": 388,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/index_tricks.pyi",
+      "size": 531,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/lib_function_base.pyi",
+      "size": 2879,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/lib_polynomial.pyi",
+      "size": 966,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/lib_utils.pyi",
+      "size": 101,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/lib_version.pyi",
+      "size": 160,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/linalg.pyi",
+      "size": 1429,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/ma.pyi",
+      "size": 6507,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/memmap.pyi",
+      "size": 174,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/modules.pyi",
+      "size": 620,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/multiarray.pyi",
+      "size": 1708,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/ndarray.pyi",
+      "size": 392,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/ndarray_misc.pyi",
+      "size": 1097,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/nditer.pyi",
+      "size": 327,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/nested_sequence.pyi",
+      "size": 479,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/npyio.pyi",
+      "size": 670,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/numerictypes.pyi",
+      "size": 129,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/random.pyi",
+      "size": 2965,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/rec.pyi",
+      "size": 758,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/scalars.pyi",
+      "size": 2936,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/shape.pyi",
+      "size": 137,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/shape_base.pyi",
+      "size": 165,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/stride_tricks.pyi",
+      "size": 339,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/strings.pyi",
+      "size": 2385,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/testing.pyi",
+      "size": 1427,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/twodim_base.pyi",
+      "size": 968,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/type_check.pyi",
+      "size": 410,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/ufunc_config.pyi",
+      "size": 610,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/ufunclike.pyi",
+      "size": 670,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/ufuncs.pyi",
+      "size": 522,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/fail/warnings_and_errors.pyi",
+      "size": 205,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/misc",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/typing/tests/data/misc/extended_precision.pyi",
+      "size": 331,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/mypy.ini",
+      "size": 254,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/arithmetic.py",
+      "size": 8374,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/array_constructors.py",
+      "size": 2584,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/array_like.py",
+      "size": 1075,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/arrayprint.py",
+      "size": 803,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/arrayterator.py",
+      "size": 420,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/bitwise_ops.py",
+      "size": 1095,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/comparisons.py",
+      "size": 3613,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/dtype.py",
+      "size": 1127,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/einsumfunc.py",
+      "size": 1406,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/flatiter.py",
+      "size": 222,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/fromnumeric.py",
+      "size": 4263,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/index_tricks.py",
+      "size": 1462,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/lib_user_array.py",
+      "size": 612,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/lib_utils.py",
+      "size": 336,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/lib_version.py",
+      "size": 317,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/literal.py",
+      "size": 1559,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/ma.py",
+      "size": 3536,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/mod.py",
+      "size": 1725,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/modules.py",
+      "size": 670,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/multiarray.py",
+      "size": 1407,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/ndarray_conversion.py",
+      "size": 1612,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/ndarray_misc.py",
+      "size": 3897,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/ndarray_shape_manipulation.py",
+      "size": 687,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/nditer.py",
+      "size": 67,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/numeric.py",
+      "size": 1717,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/numerictypes.py",
+      "size": 348,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/random.py",
+      "size": 63321,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/recfunctions.py",
+      "size": 5164,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/scalars.py",
+      "size": 3972,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/shape.py",
+      "size": 464,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/simple.py",
+      "size": 2919,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/simple_py3.py",
+      "size": 102,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/ufunc_config.py",
+      "size": 1269,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/ufunclike.py",
+      "size": 1172,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/ufuncs.py",
+      "size": 438,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/pass/warnings_and_errors.py",
+      "size": 167,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/arithmetic.pyi",
+      "size": 28144,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/array_api_info.pyi",
+      "size": 3087,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/array_constructors.pyi",
+      "size": 13290,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/arraypad.pyi",
+      "size": 675,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/arrayprint.pyi",
+      "size": 802,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/arraysetops.pyi",
+      "size": 4485,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/arrayterator.pyi",
+      "size": 1066,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/bitwise_ops.pyi",
+      "size": 5079,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/char.pyi",
+      "size": 11694,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/chararray.pyi",
+      "size": 5336,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/comparisons.pyi",
+      "size": 7459,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/constants.pyi",
+      "size": 347,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/ctypeslib.pyi",
+      "size": 4215,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/datasource.pyi",
+      "size": 606,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/dtype.pyi",
+      "size": 5216,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/einsumfunc.pyi",
+      "size": 1965,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/emath.pyi",
+      "size": 2179,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/fft.pyi",
+      "size": 1638,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/flatiter.pyi",
+      "size": 1394,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/fromnumeric.pyi",
+      "size": 15413,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/getlimits.pyi",
+      "size": 1598,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/histograms.pyi",
+      "size": 1282,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/index_tricks.pyi",
+      "size": 3311,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/lib_function_base.pyi",
+      "size": 10325,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/lib_polynomial.pyi",
+      "size": 5804,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/lib_utils.pyi",
+      "size": 453,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/lib_version.pyi",
+      "size": 592,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/linalg.pyi",
+      "size": 6065,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/ma.pyi",
+      "size": 16592,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/matrix.pyi",
+      "size": 3113,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/memmap.pyi",
+      "size": 738,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/mod.pyi",
+      "size": 7779,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/modules.pyi",
+      "size": 1909,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/multiarray.pyi",
+      "size": 7973,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/nbit_base_example.pyi",
+      "size": 708,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/ndarray_assignability.pyi",
+      "size": 2745,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/ndarray_conversion.pyi",
+      "size": 3394,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/ndarray_misc.pyi",
+      "size": 8910,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/ndarray_shape_manipulation.pyi",
+      "size": 1433,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/nditer.pyi",
+      "size": 1947,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/nested_sequence.pyi",
+      "size": 637,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/npyio.pyi",
+      "size": 3576,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/numeric.pyi",
+      "size": 6003,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/numerictypes.pyi",
+      "size": 1382,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/polynomial_polybase.pyi",
+      "size": 8145,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/polynomial_polyutils.pyi",
+      "size": 10861,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/polynomial_series.pyi",
+      "size": 6991,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/random.pyi",
+      "size": 105842,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/rec.pyi",
+      "size": 3549,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/scalars.pyi",
+      "size": 6569,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/shape.pyi",
+      "size": 275,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/shape_base.pyi",
+      "size": 2058,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/stride_tricks.pyi",
+      "size": 1342,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/strings.pyi",
+      "size": 9743,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/testing.pyi",
+      "size": 8641,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/twodim_base.pyi",
+      "size": 4382,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/type_check.pyi",
+      "size": 2459,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/ufunc_config.pyi",
+      "size": 1192,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/ufunclike.pyi",
+      "size": 1214,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/ufuncs.pyi",
+      "size": 4912,
+      "perm": 420
+    },
+    {
+      "name": "numpy/typing/tests/data/reveal/warnings_and_errors.pyi",
+      "size": 460,
+      "perm": 420
+    },
+    {
+      "name": "numpy/version.py",
+      "size": 304,
+      "perm": 420
+    },
+    {
+      "name": "numpy/version.pyi",
+      "size": 376,
+      "perm": 420
+    },
+    {
+      "name": "pdftext",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "pdftext-0.6.3.dist-info",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "pdftext-0.6.3.dist-info/INSTALLER",
+      "size": 4,
+      "perm": 420
+    },
+    {
+      "name": "pdftext-0.6.3.dist-info/LICENSE",
+      "size": 11269,
+      "perm": 420
+    },
+    {
+      "name": "pdftext-0.6.3.dist-info/METADATA",
+      "size": 8531,
+      "perm": 420
+    },
+    {
+      "name": "pdftext-0.6.3.dist-info/RECORD",
+      "size": 1935,
+      "perm": 420
+    },
+    {
+      "name": "pdftext-0.6.3.dist-info/REQUESTED",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "pdftext-0.6.3.dist-info/WHEEL",
+      "size": 88,
+      "perm": 420
+    },
+    {
+      "name": "pdftext-0.6.3.dist-info/entry_points.txt",
+      "size": 73,
+      "perm": 420
+    },
+    {
+      "name": "pdftext/extraction.py",
+      "size": 5498,
+      "perm": 420
+    },
+    {
+      "name": "pdftext/pdf",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "pdftext/pdf/chars.py",
+      "size": 3704,
+      "perm": 420
+    },
+    {
+      "name": "pdftext/pdf/links.py",
+      "size": 8038,
+      "perm": 420
+    },
+    {
+      "name": "pdftext/pdf/pages.py",
+      "size": 10463,
+      "perm": 420
+    },
+    {
+      "name": "pdftext/pdf/utils.py",
+      "size": 1933,
+      "perm": 420
+    },
+    {
+      "name": "pdftext/postprocessing.py",
+      "size": 3298,
+      "perm": 420
+    },
+    {
+      "name": "pdftext/schema.py",
+      "size": 5802,
+      "perm": 420
+    },
+    {
+      "name": "pdftext/scripts",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "pdftext/scripts/extract_text.py",
+      "size": 2746,
+      "perm": 420
+    },
+    {
+      "name": "pdftext/settings.py",
+      "size": 313,
+      "perm": 420
+    },
+    {
+      "name": "pdftext/tables.py",
+      "size": 5169,
+      "perm": 420
+    },
+    {
+      "name": "pydantic",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "pydantic-2.11.7.dist-info",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "pydantic-2.11.7.dist-info/INSTALLER",
+      "size": 4,
+      "perm": 420
+    },
+    {
+      "name": "pydantic-2.11.7.dist-info/METADATA",
+      "size": 67970,
+      "perm": 420
+    },
+    {
+      "name": "pydantic-2.11.7.dist-info/RECORD",
+      "size": 15286,
+      "perm": 420
+    },
+    {
+      "name": "pydantic-2.11.7.dist-info/WHEEL",
+      "size": 87,
+      "perm": 420
+    },
+    {
+      "name": "pydantic-2.11.7.dist-info/licenses",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "pydantic-2.11.7.dist-info/licenses/LICENSE",
+      "size": 1129,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/__init__.py",
+      "size": 15395,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "pydantic/_internal/__init__.py",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_config.py",
+      "size": 14253,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_core_metadata.py",
+      "size": 5162,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_core_utils.py",
+      "size": 6746,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_dataclasses.py",
+      "size": 8990,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_decorators.py",
+      "size": 32638,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_decorators_v1.py",
+      "size": 6185,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_discriminated_union.py",
+      "size": 25478,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_docs_extraction.py",
+      "size": 3831,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_fields.py",
+      "size": 23205,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_forward_ref.py",
+      "size": 611,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_generate_schema.py",
+      "size": 133821,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_generics.py",
+      "size": 23849,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_git.py",
+      "size": 809,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_import_utils.py",
+      "size": 402,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_internal_dataclass.py",
+      "size": 144,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_known_annotated_metadata.py",
+      "size": 16213,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_mock_val_ser.py",
+      "size": 8885,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_model_construction.py",
+      "size": 35228,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_namespace_utils.py",
+      "size": 12878,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_repr.py",
+      "size": 5081,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_schema_gather.py",
+      "size": 9114,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_schema_generation_shared.py",
+      "size": 4842,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_serializers.py",
+      "size": 1474,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_signature.py",
+      "size": 6779,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_typing_extra.py",
+      "size": 28216,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_utils.py",
+      "size": 15344,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_validate_call.py",
+      "size": 5321,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_internal/_validators.py",
+      "size": 20610,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/_migration.py",
+      "size": 11907,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/alias_generators.py",
+      "size": 2124,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/aliases.py",
+      "size": 4937,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/annotated_handlers.py",
+      "size": 4407,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/class_validators.py",
+      "size": 148,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/color.py",
+      "size": 21481,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/config.py",
+      "size": 42048,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/dataclasses.py",
+      "size": 16644,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/datetime_parse.py",
+      "size": 150,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/decorator.py",
+      "size": 145,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/deprecated",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "pydantic/deprecated/__init__.py",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/deprecated/class_validators.py",
+      "size": 10245,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/deprecated/config.py",
+      "size": 2663,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/deprecated/copy_internals.py",
+      "size": 7616,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/deprecated/decorator.py",
+      "size": 10845,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/deprecated/json.py",
+      "size": 4657,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/deprecated/parse.py",
+      "size": 2511,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/deprecated/tools.py",
+      "size": 3330,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/env_settings.py",
+      "size": 148,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/error_wrappers.py",
+      "size": 150,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/errors.py",
+      "size": 6002,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/experimental",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "pydantic/experimental/__init__.py",
+      "size": 328,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/experimental/arguments_schema.py",
+      "size": 1866,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/experimental/pipeline.py",
+      "size": 23910,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/fields.py",
+      "size": 64416,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/functional_serializers.py",
+      "size": 17102,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/functional_validators.py",
+      "size": 29560,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/generics.py",
+      "size": 144,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/json.py",
+      "size": 140,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/json_schema.py",
+      "size": 115430,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/main.py",
+      "size": 81012,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/mypy.py",
+      "size": 59265,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/networks.py",
+      "size": 41446,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/parse.py",
+      "size": 141,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/plugin",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "pydantic/plugin/__init__.py",
+      "size": 6965,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/plugin/_loader.py",
+      "size": 2167,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/plugin/_schema_validator.py",
+      "size": 5267,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/py.typed",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/root_model.py",
+      "size": 6279,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/schema.py",
+      "size": 142,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/tools.py",
+      "size": 141,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/type_adapter.py",
+      "size": 31171,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/types.py",
+      "size": 104781,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/typing.py",
+      "size": 138,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/utils.py",
+      "size": 141,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "pydantic/v1/__init__.py",
+      "size": 2946,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1/_hypothesis_plugin.py",
+      "size": 14847,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1/annotated_types.py",
+      "size": 3157,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1/class_validators.py",
+      "size": 14672,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1/color.py",
+      "size": 16844,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1/config.py",
+      "size": 6532,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1/dataclasses.py",
+      "size": 18172,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1/datetime_parse.py",
+      "size": 7724,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1/decorator.py",
+      "size": 10339,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1/env_settings.py",
+      "size": 14105,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1/error_wrappers.py",
+      "size": 5196,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1/errors.py",
+      "size": 17726,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1/fields.py",
+      "size": 50649,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1/generics.py",
+      "size": 17871,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1/json.py",
+      "size": 3390,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1/main.py",
+      "size": 44824,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1/mypy.py",
+      "size": 38949,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1/networks.py",
+      "size": 22124,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1/parse.py",
+      "size": 1821,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1/py.typed",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1/schema.py",
+      "size": 47801,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1/tools.py",
+      "size": 2881,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1/types.py",
+      "size": 35455,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1/typing.py",
+      "size": 19720,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1/utils.py",
+      "size": 25989,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1/validators.py",
+      "size": 22187,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/v1/version.py",
+      "size": 1039,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/validate_call_decorator.py",
+      "size": 4389,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/validators.py",
+      "size": 146,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/version.py",
+      "size": 2710,
+      "perm": 420
+    },
+    {
+      "name": "pydantic/warnings.py",
+      "size": 3772,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_core",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "pydantic_core-2.33.2.dist-info",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "pydantic_core-2.33.2.dist-info/INSTALLER",
+      "size": 4,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_core-2.33.2.dist-info/METADATA",
+      "size": 6883,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_core-2.33.2.dist-info/RECORD",
+      "size": 989,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_core-2.33.2.dist-info/WHEEL",
+      "size": 96,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_core-2.33.2.dist-info/licenses",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "pydantic_core-2.33.2.dist-info/licenses/LICENSE",
+      "size": 1101,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_core/__init__.py",
+      "size": 4547,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_core/_pydantic_core.cp313-win_amd64.pyd",
+      "size": 5309440,
+      "perm": 493,
+      "compressed": true
+    },
+    {
+      "name": "pydantic_core/_pydantic_core.pyi",
+      "size": 44398,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_core/core_schema.py",
+      "size": 153980,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_core/py.typed",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "pydantic_settings-2.10.1.dist-info",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "pydantic_settings-2.10.1.dist-info/INSTALLER",
+      "size": 4,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings-2.10.1.dist-info/METADATA",
+      "size": 3393,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings-2.10.1.dist-info/RECORD",
+      "size": 3966,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings-2.10.1.dist-info/WHEEL",
+      "size": 87,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings-2.10.1.dist-info/licenses",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "pydantic_settings-2.10.1.dist-info/licenses/LICENSE",
+      "size": 1103,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings/__init__.py",
+      "size": 1563,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings/exceptions.py",
+      "size": 97,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings/main.py",
+      "size": 29176,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings/py.typed",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings/sources",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "pydantic_settings/sources/__init__.py",
+      "size": 2052,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings/sources/base.py",
+      "size": 20508,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings/sources/providers",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "pydantic_settings/sources/providers/__init__.py",
+      "size": 1205,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings/sources/providers/aws.py",
+      "size": 2416,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings/sources/providers/azure.py",
+      "size": 4108,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings/sources/providers/cli.py",
+      "size": 51158,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings/sources/providers/dotenv.py",
+      "size": 5888,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings/sources/providers/env.py",
+      "size": 10717,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings/sources/providers/gcp.py",
+      "size": 5644,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings/sources/providers/json.py",
+      "size": 1436,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings/sources/providers/pyproject.py",
+      "size": 2052,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings/sources/providers/secrets.py",
+      "size": 4303,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings/sources/providers/toml.py",
+      "size": 1827,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings/sources/providers/yaml.py",
+      "size": 2305,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings/sources/types.py",
+      "size": 1554,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings/sources/utils.py",
+      "size": 7288,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings/utils.py",
+      "size": 1382,
+      "perm": 420
+    },
+    {
+      "name": "pydantic_settings/version.py",
+      "size": 19,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "pypdfium2-4.30.0.dist-info",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "pypdfium2-4.30.0.dist-info/Apache-2.0.txt",
+      "size": 11358,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2-4.30.0.dist-info/BSD-3-Clause.txt",
+      "size": 1459,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2-4.30.0.dist-info/CC-BY-4.0.txt",
+      "size": 14527,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2-4.30.0.dist-info/INSTALLER",
+      "size": 4,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2-4.30.0.dist-info/LicenseRef-PdfiumThirdParty.txt",
+      "size": 43950,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2-4.30.0.dist-info/METADATA",
+      "size": 48513,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2-4.30.0.dist-info/RECORD",
+      "size": 5968,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2-4.30.0.dist-info/WHEEL",
+      "size": 99,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2-4.30.0.dist-info/dep5-wheel",
+      "size": 1033,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2-4.30.0.dist-info/entry_points.txt",
+      "size": 58,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2-4.30.0.dist-info/top_level.txt",
+      "size": 24,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/__init__.py",
+      "size": 251,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/__main__.py",
+      "size": 1992,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/_cli",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "pypdfium2/_cli/__init__.py",
+      "size": 117,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/_cli/_parsers.py",
+      "size": 3385,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/_cli/arrange.py",
+      "size": 1547,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/_cli/attachments.py",
+      "size": 2324,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/_cli/extract_images.py",
+      "size": 2558,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/_cli/extract_text.py",
+      "size": 1073,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/_cli/imgtopdf.py",
+      "size": 2252,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/_cli/pageobjects.py",
+      "size": 3216,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/_cli/pdfinfo.py",
+      "size": 1923,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/_cli/render.py",
+      "size": 12852,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/_cli/tile.py",
+      "size": 2283,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/_cli/toc.py",
+      "size": 1120,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/_helpers",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "pypdfium2/_helpers/__init__.py",
+      "size": 492,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/_helpers/attachment.py",
+      "size": 5182,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/_helpers/bitmap.py",
+      "size": 13373,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/_helpers/document.py",
+      "size": 26506,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/_helpers/matrix.py",
+      "size": 6153,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/_helpers/misc.py",
+      "size": 275,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/_helpers/page.py",
+      "size": 20031,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/_helpers/pageobjects.py",
+      "size": 16612,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/_helpers/textpage.py",
+      "size": 12544,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/_helpers/unsupported.py",
+      "size": 1733,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/_library_scope.py",
+      "size": 1629,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/internal",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "pypdfium2/internal/__init__.py",
+      "size": 236,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/internal/bases.py",
+      "size": 3433,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/internal/consts.py",
+      "size": 6494,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/internal/utils.py",
+      "size": 2390,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/raw.py",
+      "size": 260,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/version.json",
+      "size": 161,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2/version.py",
+      "size": 6658,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2_raw",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "pypdfium2_raw/__init__.py",
+      "size": 323,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2_raw/bindings.py",
+      "size": 137668,
+      "perm": 420
+    },
+    {
+      "name": "pypdfium2_raw/pdfium.dll",
+      "size": 5446656,
+      "perm": 420,
+      "compressed": true
+    },
+    {
+      "name": "pypdfium2_raw/version.json",
+      "size": 143,
+      "perm": 420
+    },
+    {
+      "name": "python_dotenv-1.1.1.dist-info",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "python_dotenv-1.1.1.dist-info/INSTALLER",
+      "size": 4,
+      "perm": 420
+    },
+    {
+      "name": "python_dotenv-1.1.1.dist-info/METADATA",
+      "size": 24628,
+      "perm": 420
+    },
+    {
+      "name": "python_dotenv-1.1.1.dist-info/RECORD",
+      "size": 1728,
+      "perm": 420
+    },
+    {
+      "name": "python_dotenv-1.1.1.dist-info/WHEEL",
+      "size": 91,
+      "perm": 420
+    },
+    {
+      "name": "python_dotenv-1.1.1.dist-info/entry_points.txt",
+      "size": 47,
+      "perm": 420
+    },
+    {
+      "name": "python_dotenv-1.1.1.dist-info/licenses",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "python_dotenv-1.1.1.dist-info/licenses/LICENSE",
+      "size": 1556,
+      "perm": 420
+    },
+    {
+      "name": "python_dotenv-1.1.1.dist-info/top_level.txt",
+      "size": 7,
+      "perm": 420
+    },
+    {
+      "name": "typing_extensions-4.15.0.dist-info",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "typing_extensions-4.15.0.dist-info/INSTALLER",
+      "size": 4,
+      "perm": 420
+    },
+    {
+      "name": "typing_extensions-4.15.0.dist-info/METADATA",
+      "size": 3259,
+      "perm": 420
+    },
+    {
+      "name": "typing_extensions-4.15.0.dist-info/RECORD",
+      "size": 580,
+      "perm": 420
+    },
+    {
+      "name": "typing_extensions-4.15.0.dist-info/WHEEL",
+      "size": 82,
+      "perm": 420
+    },
+    {
+      "name": "typing_extensions-4.15.0.dist-info/licenses",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "typing_extensions-4.15.0.dist-info/licenses/LICENSE",
+      "size": 13936,
+      "perm": 420
+    },
+    {
+      "name": "typing_extensions.py",
+      "size": 160429,
+      "perm": 420
+    },
+    {
+      "name": "typing_inspection",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "typing_inspection-0.4.1.dist-info",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "typing_inspection-0.4.1.dist-info/INSTALLER",
+      "size": 4,
+      "perm": 420
+    },
+    {
+      "name": "typing_inspection-0.4.1.dist-info/METADATA",
+      "size": 2552,
+      "perm": 420
+    },
+    {
+      "name": "typing_inspection-0.4.1.dist-info/RECORD",
+      "size": 1076,
+      "perm": 420
+    },
+    {
+      "name": "typing_inspection-0.4.1.dist-info/WHEEL",
+      "size": 87,
+      "perm": 420
+    },
+    {
+      "name": "typing_inspection-0.4.1.dist-info/licenses",
+      "size": 0,
+      "perm": 2147484141
+    },
+    {
+      "name": "typing_inspection-0.4.1.dist-info/licenses/LICENSE",
+      "size": 1090,
+      "perm": 420
+    },
+    {
+      "name": "typing_inspection/__init__.py",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "typing_inspection/introspection.py",
+      "size": 22534,
+      "perm": 420
+    },
+    {
+      "name": "typing_inspection/py.typed",
+      "size": 0,
+      "perm": 420
+    },
+    {
+      "name": "typing_inspection/typing_objects.py",
+      "size": 16912,
+      "perm": 420
+    },
+    {
+      "name": "typing_inspection/typing_objects.pyi",
+      "size": 9179,
+      "perm": 420
+    }
+  ]
+}
